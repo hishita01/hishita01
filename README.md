@@ -70,3 +70,11 @@ OpenTelemetry
 <p align="center">
   <i>Build it. Break it. Understand it. Make it better.</i>
 </p>
+
+---
+
+## Engineering telemetry
+
+<img src="./assets/dashboard.svg"
+     alt="Automatically updated repository activity"
+     width="100%">
