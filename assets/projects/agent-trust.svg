@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 800 180">
+      <defs>
+        <pattern id="grid" width="20" height="20"
+          patternUnits="userSpaceOnUse">
+          <path d="M20 0H0V20" fill="none"
+            stroke="#263348" stroke-width=".4"/>
+        </pattern>
+      </defs>
+
+      <rect width="800" height="180" rx="12" fill="#0B1220"/>
+      <rect width="800" height="180" rx="12" fill="url(#grid)"/>
+      <rect x="1" y="1" width="798" height="178" rx="12"
+        fill="none" stroke="#334155"/>
+
+      <rect x="24" y="25" width="3" height="30" rx="2"
+        fill="#64DFBA"/>
+
+      <text x="40" y="44" fill="#64DFBA"
+        font-family="monospace" font-size="11"
+        letter-spacing="2">AI SECURITY / RESEARCH</text>
+
+      <text x="32" y="86" fill="#F1F5F9"
+        font-family="Arial,sans-serif"
+        font-size="28" font-weight="bold">Agent Trust Boundaries</text>
+
+      <text x="32" y="115" fill="#94A3B8"
+        font-family="Arial,sans-serif"
+        font-size="14">Evaluating authorization and AI agent behavior.</text>
+
+      <path d="M32 135H580" stroke="#334155"/>
+
+      <text x="32" y="157" fill="#64DFBA"
+        font-family="monospace"
+        font-size="12">840 decisions  /  140 scenarios  /  57 tests</text>
+
+      <g stroke="#64DFBA" stroke-width="1.2"
+        fill="none" opacity=".65">
+        <path d="M630 50H680V90H750V130"/>
+        <path d="M630 130H680V90"/>
+        <circle cx="680" cy="90" r="15"/>
+        <circle cx="630" cy="50" r="5"/>
+        <circle cx="630" cy="130" r="5"/>
+        <circle cx="750" cy="130" r="5"/>
+        <circle cx="750" cy="50" r="5"/>
+        <path d="M680 90L750 50"/>
+      </g>
+    </svg>

@@ -20,34 +20,20 @@ backend engineering, and distributed systems.
 
 ## Selected engineering work
 
-### Agent Trust Boundaries
+<a href="https://github.com/hishita01/agent-trust-boundaries">
+  <img src="./assets/projects/agent-trust.svg"
+       width="100%" alt="Agent Trust Boundaries">
+</a>
 
-When an AI agent understands its instructions,
-does it necessarily make the right decision?
+<a href="https://github.com/BigDataSystemsTeam5/MiniManus">
+  <img src="./assets/projects/minimanus.svg"
+       width="100%" alt="MiniManus">
+</a>
 
-An empirical investigation into prompt injection,
-tool authorization, and independent enforcement
-of trust boundaries.
-
-| Model decisions | Evaluation scenarios | Automated tests |
-|:---:|:---:|:---:|
-| 840 | 140 | 57 |
-
-[Explore the research](https://github.com/hishita01/agent-trust-boundaries)
-
-### MiniManus
-
-An agentic AI research assistant exploring multi-step
-research and intelligent task orchestration.
-
-[Explore the project](https://github.com/BigDataSystemsTeam5/MiniManus)
-
-### Document Intelligence
-
-An LLM-powered pipeline for document processing,
-retrieval, and grounded information extraction.
-
-[Explore the project](https://github.com/BigDataSystemsTeam5/LLM-Powered-Document-Intelligence-RAG-Pipeline-)
+<a href="https://github.com/BigDataSystemsTeam5/LLM-Powered-Document-Intelligence-RAG-Pipeline-">
+  <img src="./assets/projects/document-intelligence.svg"
+       width="100%" alt="Document Intelligence">
+</a>
 
 ---
 
