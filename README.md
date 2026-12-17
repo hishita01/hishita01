@@ -25,6 +25,9 @@ backend engineering, and distributed systems.
        width="100%" alt="Agent Trust Boundaries">
 </a>
 
+[![Interactive Playground](https://img.shields.io/badge/Interactive_Playground-Live_Demo-00B894)](https://agent-trust-lab.streamlit.app)
+
+
 <a href="https://github.com/BigDataSystemsTeam5/MiniManus">
   <img src="./assets/projects/minimanus.svg"
        width="100%" alt="MiniManus">
